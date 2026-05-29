@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "585863686288",
+    "project_id": "elara-clothing",
+    "storage_bucket": "elara-clothing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585863686288:android:370691ecf83be703ea5015",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "585863686288-d8d35dcjg2so28rv7jpkodvk4a63bdsu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_2",
+            "certificate_hash": "ebe0083111ee4a04a5f645df34fcc090374f501d"
+          }
+        },
+        {
+          "client_id": "585863686288-146r43027tb8d9nm6u1j306r5v1getpt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwFET_AOn7UT7w2Yq-TM4rZrVOEvnTr0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "585863686288-146r43027tb8d9nm6u1j306r5v1getpt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "585863686288-b5ucc04t1dkc5s5e0qh1ud9ep0togujj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,39 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "elara-clothing",
+          "appId": "1:585863686288:android:370691ecf83be703ea5015",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "elara-clothing",
+          "configurations": {
+            "android": "1:585863686288:android:370691ecf83be703ea5015",
+            "ios": "1:585863686288:ios:8de99f24dc013b48ea5015",
+            "macos": "1:585863686288:ios:8de99f24dc013b48ea5015",
+            "web": "1:585863686288:web:030262f94117f04eea5015",
+            "windows": "1:585863686288:web:98a92336cef6e14aea5015"
+          }
+        }
+      }
+    }
+  }
+}

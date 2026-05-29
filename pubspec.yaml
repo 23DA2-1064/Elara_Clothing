@@ -1,0 +1,66 @@
+name: elara_clothing
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  google_sign_in: ^6.2.1
+  local_auth: ^2.3.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  font_awesome_flutter: ^10.6.0
+  firebase_core: ^4.8.0
+  cloud_firestore: ^6.4.0
+  firebase_auth: ^6.5.0
+  firebase_storage: ^13.4.0
+  intl: ^0.20.2
+  share_plus: ^13.1.0
+  app_links: ^7.0.0
+  path_provider: ^2.1.5
+  http: ^1.6.0
+  path: ^1.9.1
+  easy_localization: ^3.0.7
+  shared_preferences: ^2.5.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/translations/
+    - assets/icons/
+    - assets/images/
+    - assets/images/Accessories/bracelets/
+    - assets/images/Accessories/earrings/
+    - assets/images/Accessories/necklaces/
+    - assets/images/Accessories/rings/
+    - assets/images/Kids&Baby/new_born/
+    - assets/images/Kids&Baby/pants/
+    - assets/images/Kids&Baby/shoes/
+    - assets/images/Kids&Baby/t-shirts/
+    - assets/images/Men_Fashion/jackets/
+    - assets/images/Men_Fashion/pants/
+    - assets/images/Men_Fashion/shirts/
+    - assets/images/Men_Fashion/t-shirts/
+    - assets/images/Women_Style/jackets/
+    - assets/images/Women_Style/jeans/
+    - assets/images/Women_Style/sarees/
+    - assets/images/Women_Style/skirts/
+    - assets/images/Women_Style/tops/
